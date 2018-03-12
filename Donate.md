@@ -1,4 +1,0 @@
-If you find this software useful, please consider showing your appreciation to keep us motivated to improve it continuously by donating some IOTA
-
-Donation address:
-[WQEEXMP9FMHOVTTAHFDRRXMWBDRXUKPQJUQFSVBFJNSDRHKCPZLBHVQYCEPTFNRAQQDM9SPLADPIEGDIXASNJUSMUW](https://thetangle.org/address/WQEEXMP9FMHOVTTAHFDRRXMWBDRXUKPQJUQFSVBFJNSDRHKCPZLBHVQYCEPTFNRAQQDM9SPLADPIEGDIXASNJUSMUW)
