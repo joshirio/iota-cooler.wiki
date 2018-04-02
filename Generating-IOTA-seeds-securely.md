@@ -1,5 +1,6 @@
 # How to Securely Generate IOTA Seeds
 
+## Introduction and Security Tips
 To keep your funds save with IOTAcooler, your seeds must be generated in a secure manner and most importantly **never copied/pasted or viewed on an online device**. A seed that was interacted with on an online device can be considered compromised and should be replaced as soon as possible, by moving funds to a new and secure seed.
 
 IOTAcooler requires two seeds to create a wallet. The first seed, called the `online signer seed`, is stored inside the encrypted wallet file and is accessed by the `online signing device`, that is your main wallet on your regular computer. The second seed, called the `offline singer seed`, is never stored by the software and should be kept completely offline, ie. never copy/paste/view it on a device that is connected to the internet. These two seeds are combined to create multisig addresses, which require both seeds to sign outgoing transfers to spend funds.
@@ -9,6 +10,7 @@ Rules:
 - Generate seeds only on offline devices, a disconnected system running from live a read-only Linux image is the most secure option
 - Never copy/paste/view your seeds on a connected device
 - Backup your seeds by writing them down on paper and/or store them encrypted on your offline device with KeePass(XC) or Veracrypt. Storing them on the offline device makes the transaction signing process more usable and faster.
+- When you decide to turn your offline device back to a general purpose device, make sure to wipe your operating system completely to avoid any leaks, especially when using proprietary systems like Windows/macOS. If you sign your transaction on a live Linux image this is not required due to the fact that a read-only live linux system doesn't touch your hard disks and everything is held inside the RAM and lost on reboot.
 
 IOTAcooler generates two secure seeds automatically on the `offline signing device` during the wallet creation wizard. Although the software uses a **Cryptographically Secure Pseudo-Random Number Generator** (CSPRNG) to generate secure seeds, it is still possible, if you prefer, to provide your own seeds while creating a wallet.
 
