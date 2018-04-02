@@ -10,6 +10,8 @@ Rules:
 - Never copy/paste/view your seeds on a connected device
 - Backup your seeds by writing them down on paper and/or store them encrypted on your offline device with KeePass(XC) or Veracrypt. Storing them on the offline device makes the transaction signing process more usable and faster.
 
+IOTAcooler generates two secure seeds automatically on the `offline signing device` during the wallet creation wizard. Although the software uses a **Cryptographically Secure Pseudo-Random Number Generator** (CSPRNG) to generate secure seeds, it is still possible, if you prefer, to provide your own seeds while creating a wallet.
+
 ## Windows
 ### KeePass
 
