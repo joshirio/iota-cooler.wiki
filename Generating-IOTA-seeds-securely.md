@@ -1,7 +1,7 @@
 # How to Securely Generate IOTA Seeds
 
 ## Introduction and Security Tips
-To keep your funds save with IOTAcooler, your seeds must be generated in a secure manner and most importantly **never copied/pasted or viewed on an online device**. A seed that was interacted with on an online device can be considered compromised and should be replaced as soon as possible, by moving funds to a new and secure seed.
+To keep your funds save with IOTAcooler, your seeds must be generated in a secure manner and most importantly **never copied/pasted or viewed on an online device**. A seed that was interacted with on an online device can be considered compromised and should be replaced as soon as possible by moving funds to a new and secure seed.
 
 IOTAcooler requires two seeds to create a wallet. The first seed, called the `online signer seed`, is stored inside the encrypted wallet file and is accessed by the `online signing device`, that is your main wallet on your regular computer. The second seed, called the `offline singer seed`, is never stored by the software and should be kept completely offline, ie. never copy/paste/view it on a device that is connected to the internet. These two seeds are combined to create multisig addresses, which require both seeds to sign outgoing transfers to spend funds.
 
