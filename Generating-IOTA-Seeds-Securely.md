@@ -20,7 +20,7 @@ IOTAcooler generates two secure seeds automatically on the `offline signing devi
 
 ## Windows
 ### KeePass
-[KeePass] is an open-source password manager for Windows that is able to generate custom defined random passwords, including 81 long characters IOTA seeds consisting only of letters ranging from A-Z and the digit 9.
+[KeePass](https://keepass.info/) is an open-source password manager for Windows that is able to generate custom defined random passwords, including 81 long characters IOTA seeds consisting only of letters ranging from A-Z and the digit 9.
 A good and simple tutorial can be found [here](https://ukcryptocurrency.com/iota/how-to-make-an-iota-seed/) (or [archived version](https://archive.is/CuN5x))
 
 ## macOS
