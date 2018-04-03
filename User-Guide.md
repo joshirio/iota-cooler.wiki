@@ -44,15 +44,15 @@ Click on `Send` after opening a wallet file.
 
 You can add one or more recipients. Note that the higher the amount of receivers the longer it takes to do the proof of work by the connected node, in some cases if the receivers are too many the transaction request could time out and fail. If at any point you decide to cancel an unfinished transaction, click the `Abort transaction` button to revert it.
 
+Once the receiving addresses, amounts and transaction tag was set, the `offline device` requires the `offline signing seed` to sign the transaction.
+
 ![Offline Sign](https://raw.githubusercontent.com/joshirio/iota-cooler/master/stuff/screenshots/offline_sign_tx.png)
 
-Once the receiving addresses, amounts and transaction tag was set, the `offline device` requires the `offline signing seed` to sign the transaction.
+After signing the transaction offline, the `online device` will load and broadcast the signed multisig transaction to the Tangle.
 
 ![Online Send](https://raw.githubusercontent.com/joshirio/iota-cooler/master/stuff/screenshots/online_tx_broadcast.png)
 
 ![Online Sent](https://raw.githubusercontent.com/joshirio/iota-cooler/master/stuff/screenshots/tx_broadcast_done.png)
-
-After signing the transaction offline, the `online device` will load and broadcast the signed multisig transaction to the Tangle.
 
 ### If a Transaction Gets Stuck
 IOTAcooler used [CarrIOTA Field](http://field.carriota.com) as the default node provider. Field automatically promotes and reattaches a transaction until it is confirmed, so no additional intervention is required by the user. If you use a custom node provider or want to confirm an external transaction, you can use the built-in transaction promoter/reattacher. Menu `Tools->Promote/Reattach a transaction`.
