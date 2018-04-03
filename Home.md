@@ -1,3 +1,2 @@
 Welcome to the iota-cooler wiki!
-
-Select a page from the sidebar on the right.
+Please checkout the [use guide](https://github.com/joshirio/iota-cooler/wiki/User-Guide) or select a page from the sidebar on the right.
