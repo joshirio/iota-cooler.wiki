@@ -5,5 +5,11 @@ Please read the [introduction and security tips](https://github.com/joshirio/iot
 
 ## Device Roles
 There are two roles a device can play in IOTAcooler. For testing purposes, it is possible to change the active role on the current device, see [testing IOTAcooler on the same device](https://github.com/joshirio/iota-cooler/wiki/Testing-IOTAcooler-on-the-same-device).
+
 ### Online Signing Device
+This is your main computer which has an active connection to the internet. No additional security measures are needed when dealing with this device, except to never open/edit/copy/paste the offline signing seed with this device. Even if the online computer is compromised, for example by viruses, malware or keyloggers, your wallet balance is still protected against theft, because the offline signing key is kept separately and offline by the second device.
+
 ### Offline Signing Device
+This is your second device that, once finsihed the initial setup, must be kept consistently offline. And even after the device has ended its service, ie. no longer needed or the purpose changed, it must be wiped completely to avoid any leaks, especially when using proprietary systems like Windows or macOS. The offline device can run any operating system supported by the IOTAcooler software as long as it is always offline after the initial software installation.
+
+It is recommended to run IOTAcooler on a live linux image like [Ubuntu](https://www.ubuntu.com/) or [Manjaro](https://manjaro.org/) for the offline signing process. Once the live linux system is booted ([live Ubuntu USB stick tutorial](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows)) everything is kept inside the RAM which is later completely wiped on reboot. You can download and run IOTAcooler on almost any distro by using the AppImage version. After downloading all other optional programs, like KeePassXC or Veracrypt, make sure to disconnect and keep offline the system while executing IOTAcooler, until the system is rebooted.
