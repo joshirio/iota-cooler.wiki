@@ -13,3 +13,15 @@ This is your main computer which has an active connection to the internet. No ad
 This is your second device that, once finsihed the initial setup, must be kept consistently offline. And even after the device has ended its service, ie. no longer needed or the purpose changed, it must be wiped completely to avoid any leaks, especially when using proprietary systems like Windows or macOS. The offline device can run any operating system supported by the IOTAcooler software as long as it is always offline after the initial software installation.
 
 It is recommended to run IOTAcooler on a live linux image like [Ubuntu](https://www.ubuntu.com/) or [Manjaro](https://manjaro.org/) for the offline signing process. Once the live linux system is booted ([live Ubuntu USB stick tutorial](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows)) everything is kept inside the RAM which is later completely wiped on reboot. You can download and run IOTAcooler on almost any distro by using the AppImage version. After downloading all other optional programs, like KeePassXC or Veracrypt, make sure to disconnect and keep offline the system while executing IOTAcooler, until the system is rebooted.
+
+## Creating a Wallet
+Select `create new wallet` when starting the software.
+
+![New Wallet](https://raw.githubusercontent.com/joshirio/iota-cooler/master/stuff/screenshots/new_wallet.png)
+
+Specify the wallet saving path, wallet password and wallet type. The wallet password is used to encrypt the wallet file which holds data about transactions, addresses, wallet state and contains the online seed. The offline seed is never saved to the wallet file which is still encrypted to protect other sensitive information, like past transactions, and to allow storing the wallet file online in cloud drives, which makes it easier to sync and use the most recent and up to date wallet file.
+
+After each transaction the wallet state changes, this is why it is important to always backup/sync the most recent wallet file. If something goes wrong, and you end up using an old wallet file, IOTAcooler will warn you about it because each time, at startup, IOTAcooler checks if the current main wallet address was already spent.
+
+When creating a new wallet file, it is also possible to import the balance from a previous IOTAcooler wallet, please see the [wallet recovery](https://github.com/joshirio/iota-cooler/wiki/Wallet-Recovery-from-IOTAcooler-Seeds) wiki page.
+
