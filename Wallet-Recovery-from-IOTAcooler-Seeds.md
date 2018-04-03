@@ -11,7 +11,8 @@ To restore a wallet, select the `Restore wallet from seeds` option during the ne
 ![Wallet Recovery](https://raw.githubusercontent.com/joshirio/iota-cooler/master/stuff/screenshots/restore_wallet.gif)
 
 Creating a new wallet is required to restore the past wallet balance. After the wallet creation wizard is complete, a wallet recovery wizard is shown.
-**NOTE:** do not enter your seeds in the manual seed generation method option of the wallet creation wizard. The recovery wizard will ask explicitly for your recovery seeds only after a new wallet file was created.
+
+**NOTE:** do not enter your seeds in the manual seed generation method option of the wallet creation wizard. The recovery wizard will ask you explicitly for the recovery seeds only after a new wallet file was created.
 
 ![Wallet Recovery](https://raw.githubusercontent.com/joshirio/iota-cooler/master/stuff/screenshots/wallet_recovery_input_seeds.png)
 
@@ -20,3 +21,9 @@ The wallet recovery wizard will generate a batch of 200 addresses at a time whic
 ![Wallet Recovery](https://raw.githubusercontent.com/joshirio/iota-cooler/master/stuff/screenshots/wallet_recovery_addr_gen.png)
 
 ![Wallet Recovery](https://raw.githubusercontent.com/joshirio/iota-cooler/master/stuff/screenshots/wallet_recover_addr_checking.gif)
+
+After the balance is correctly identified, the recovery wizard will generate the appropriate multisig transaction to move the funds to the new wallet. The transfer must be signed by the `offline signing device` which requires you the enter the recovery seeds again.
+
+![Wallet Recovery](https://raw.githubusercontent.com/joshirio/iota-cooler/master/stuff/screenshots/wallet_recovery_tx_sign.png)
+
+Once the transaction is signed and broadcast, the funds will appear on your new wallet.
