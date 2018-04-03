@@ -14,6 +14,8 @@ Rules:
 
 IOTAcooler generates two secure seeds automatically on the `offline signing device` during the wallet creation wizard. Although the software uses a **Cryptographically Secure Pseudo-Random Number Generator** (CSPRNG) to generate secure seeds, it is still possible, if you prefer, to provide your own seeds while creating a wallet.
 
+![Custom Seed](https://raw.githubusercontent.com/joshirio/iota-cooler/master/stuff/screenshots/custom_seeds.gif)
+
 ***
 
 ## Windows
