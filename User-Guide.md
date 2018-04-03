@@ -25,3 +25,12 @@ After each transaction the wallet state changes, this is why it is important to 
 
 When creating a new wallet file, it is also possible to import the balance from a previous IOTAcooler wallet, please see the [wallet recovery](https://github.com/joshirio/iota-cooler/wiki/Wallet-Recovery-from-IOTAcooler-Seeds) wiki page.
 
+![New Wallet](https://raw.githubusercontent.com/joshirio/iota-cooler/master/stuff/screenshots/wallet_ini_seeds.png)
+
+The seeds for IOTAcooler are generated securely on the `offline device`. The automatic generation method uses a Cryptographically Secure Pseudo-Random Number Generator (CSPRNG) but if you prefer, you can provide your custom generated seeds, please read the [generating secure IOTA seeds](https://github.com/joshirio/iota-cooler/wiki/Generating-IOTA-Seeds-Securely) wiki page in that case.
+
+![New Wallet](https://raw.githubusercontent.com/joshirio/iota-cooler/master/stuff/screenshots/wallet_backup.png)
+
+![New Wallet](https://raw.githubusercontent.com/joshirio/iota-cooler/master/stuff/screenshots/wallet_backup_conf.png)
+
+Backup and confirm your seeds to complete the wallet creation. It is recommended to store the seeds encrypted on the offline device by using a secure password manager like [KeePass](https://keepass.info/) or [KeePassXC](https://keepassxc.org/). You can also write them down on paper or print the backup PDF file. If you device to print the seeds, make sure to configure the printer beforehand, during the device initial setup phase with an active internet connection. If you store the seeds encrypted with a password manager, make sure to never open them on an online device, because malware could capture the clipboard data, log keystrokes or capture screenshots to steal your seeds.
