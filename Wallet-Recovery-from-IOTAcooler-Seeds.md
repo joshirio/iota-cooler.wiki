@@ -3,9 +3,20 @@ IOTAcooler is able to recover funds solely from the two multisig seeds, which ar
 
 Since the wallet is stateful, meaning all transactions, operations and addresses are stored inside the encrypted wallet file, it is required to create a new and fresh wallet file, in order to import your funds from the previous wallet. Restoring a wallet balance works even after IOTA snapshots, where transactions are prunded from the Tangle, because the recovery process walks through a list of past addresses (snapshot persistent list) until an unspent address is found. **This is why it is critically important to restore funds only from seeds that were exclusively used by IOTAcooler**, otherwise change addresses and thus the wallet balance cannot be identified in a guaranteed manner.
 
-## Restoring a Wallet
-To restore a wallet, select the `recover wallet from seeds` option during the new wallet creation wizard.
+The security sensitive steps of the wallet recovery process (address generation, transaction signing) follows the design principles behind IOTAcooler, allowing a complete wallet balance recovery offline by never exposing the seeds to the internet.
 
-![Wallet Recovery](https://github.com/joshirio/iota-cooler/blob/master/stuff/screenshots/restore_wallet.gif?raw=true)
+## Restoring a Wallet
+To restore a wallet, select the `Restore wallet from seeds` option during the new wallet creation wizard.
+
+![Wallet Recovery](https://raw.githubusercontent.com/joshirio/iota-cooler/master/stuff/screenshots/restore_wallet.gif)
 
 Creating a new wallet is required to restore the past wallet balance. After the wallet creation wizard is complete, a wallet recovery wizard is shown.
+**NOTE:** do not enter your seeds in the manual seed generation method option of the wallet creation wizard. The recovery wizard will ask explicitly for your recovery seeds only after a new wallet file was created.
+
+![Wallet Recovery](https://raw.githubusercontent.com/joshirio/iota-cooler/master/stuff/screenshots/wallet_recovery_input_seeds.png)
+
+The wallet recovery wizard will generate a batch of 200 addresses at a time which are then checked against the Tangle to detect the latest unspent address with the remaining wallet balance.
+
+![Wallet Recovery](https://raw.githubusercontent.com/joshirio/iota-cooler/master/stuff/screenshots/wallet_recovery_addr_gen.png)
+
+![Wallet Recovery](https://raw.githubusercontent.com/joshirio/iota-cooler/master/stuff/screenshots/wallet_recover_addr_checking.gif)
