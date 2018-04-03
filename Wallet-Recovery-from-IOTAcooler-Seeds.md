@@ -27,3 +27,4 @@ After the balance is correctly identified, the recovery wizard will generate the
 ![Wallet Recovery](https://raw.githubusercontent.com/joshirio/iota-cooler/master/stuff/screenshots/wallet_recovery_tx_sign.png)
 
 Once the transaction is signed and broadcast, the funds will appear on your new wallet.
+In case of errors, please try again and check the seeds order: offline seed, online seed when entering the recovery seeds.
