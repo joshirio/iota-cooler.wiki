@@ -53,3 +53,10 @@ Once the receiving addresses, amounts and transaction tag was set, the `offline 
 ![Online Sent](https://raw.githubusercontent.com/joshirio/iota-cooler/master/stuff/screenshots/tx_broadcast_done.png)
 
 After signing the transaction offline, the `online device` will load and broadcast the signed multisig transaction to the Tangle.
+
+### If a Transaction Gets Stuck
+IOTAcooler used [CarrIOTA Field](http://field.carriota.com) as the default node provider. Field automatically promotes and reattaches a transaction until it is confirmed, so no additional intervention is required by the user. If you use a custom node provider or want to confirm an external transaction, you can use the built-in transaction promoter/reattacher. Menu `Tools->Promote/Reattach a transaction`.
+
+![Reattach](https://raw.githubusercontent.com/joshirio/iota-cooler/master/stuff/screenshots/reattach_tool.png)
+
+You can find the tail transaction hash by visiting a [tangle explorer](https://thetangle.org/) and navigating to the transaction at `index 0` in the bundle.
