@@ -23,6 +23,8 @@ Specify the wallet saving path, wallet password and wallet type. The wallet pass
 
 After each transaction the wallet state changes, this is why it is important to always backup/sync the most recent wallet file. If something goes wrong, and you end up using an old wallet file, IOTAcooler will warn you about it because each time, at startup, IOTAcooler checks if the current main wallet address was already spent.
 
+![Wallet Error](https://raw.githubusercontent.com/joshirio/iota-cooler/master/stuff/screenshots/wallet_old_warning.png)
+
 When creating a new wallet file, it is also possible to import the balance from a previous IOTAcooler wallet, please see the [wallet recovery](https://github.com/joshirio/iota-cooler/wiki/Wallet-Recovery-from-IOTAcooler-Seeds) wiki page.
 
 ![New Wallet](https://raw.githubusercontent.com/joshirio/iota-cooler/master/stuff/screenshots/wallet_ini_seeds.png)
@@ -34,3 +36,20 @@ The seeds for IOTAcooler are generated securely on the `offline device`. The aut
 ![New Wallet](https://raw.githubusercontent.com/joshirio/iota-cooler/master/stuff/screenshots/wallet_backup_conf.png)
 
 Backup and confirm your seeds to complete the wallet creation. It is recommended to store the seeds encrypted on the offline device by using a secure password manager like [KeePass](https://keepass.info/) or [KeePassXC](https://keepassxc.org/). You can also write them down on paper or print the backup PDF file. If you decide to print the seeds, make sure to configure the printer beforehand, during the device initial setup phase with an active internet connection. If you store the seeds encrypted with a password manager, make sure to never open them on an online device, because malware could capture the clipboard data, log keystrokes or capture screenshots and then steal your seeds.
+
+## Making a Transaction
+Click on `Send` after opening a wallet file.
+
+![Wallet Send](https://raw.githubusercontent.com/joshirio/iota-cooler/master/stuff/screenshots/make_tx.gif)
+
+You can add one or more recipients. Note that the higher the amount of receivers the longer it takes to do the proof of work by the connected node, in some cases if the receivers are too many the transaction request could time out and fail. If at any point you decide to cancel an unfinished transaction, click the `Abort transaction` button to revert it.
+
+![Offline Sign](https://raw.githubusercontent.com/joshirio/iota-cooler/master/stuff/screenshots/offline_sign_tx.png)
+
+Once the receiving addresses, amounts and transaction tag was set, the `offline device` requires the `offline signing seed` to sign the transaction.
+
+![Online Send](https://raw.githubusercontent.com/joshirio/iota-cooler/master/stuff/screenshots/online_tx_broadcast.png)
+
+![Online Sent](https://raw.githubusercontent.com/joshirio/iota-cooler/master/stuff/screenshots/tx_broadcast_done.png)
+
+After signing the transaction offline, the `online device` will load and broadcast the signed multisig transaction to the Tangle.
