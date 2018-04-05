@@ -29,7 +29,7 @@ When creating a new wallet file, it is also possible to import the balance from 
 
 ![New Wallet](https://raw.githubusercontent.com/joshirio/iota-cooler/master/stuff/screenshots/wallet_ini_seeds.png)
 
-The seeds for IOTAcooler are generated securely on the `offline device`. The automatic generation method uses a Cryptographically Secure Pseudo-Random Number Generator (CSPRNG) but if you prefer, you can provide your custom generated seeds, please read the [generating secure IOTA seeds](https://github.com/joshirio/iota-cooler/wiki/Generating-IOTA-Seeds-Securely) wiki page in that case.
+The seeds for IOTAcooler are generated securely on the `offline device`. The automatic generation method uses a Cryptographically Secure Pseudo-Random Number Generator (CSPRNG) but if you prefer, you can provide your own custom generated seeds, please read the [generating secure IOTA seeds](https://github.com/joshirio/iota-cooler/wiki/Generating-IOTA-Seeds-Securely) wiki page in that case.
 
 ![New Wallet](https://raw.githubusercontent.com/joshirio/iota-cooler/master/stuff/screenshots/wallet_backup.png)
 
