@@ -12,7 +12,7 @@ To restore a wallet, select the `Restore wallet from seeds` option during the ne
 
 Creating a new wallet is required to restore the past wallet balance. After the wallet creation wizard is complete, a wallet recovery wizard is shown.
 
-**NOTE:** do not enter your seeds in the manual seed generation method option of the wallet creation wizard. The recovery wizard will ask you explicitly for the recovery seeds only after a new wallet file was created.
+**NOTE:** do not enter your seeds in the manual seed generation method option of the wallet creation wizard. The recovery wizard will ask you explicitly for the recovery seeds only after a new wallet file is created.
 
 ![Wallet Recovery](https://raw.githubusercontent.com/joshirio/iota-cooler/master/stuff/screenshots/wallet_recovery_input_seeds.png)
 
